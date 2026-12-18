@@ -1,0 +1,162 @@
+[2026-12-17 01:04:48.347] [modengine] [info] Attempting to load global config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\diste\ModEngine\modengine2\config.toml
+[2026-12-17 01:04:48.348] [modengine] [info] Attempting to load mod settings config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\config_eldenringrandomizer.toml
+[2026-12-17 01:04:48.349] [modengine] [info] Local config loaded
+[2026-12-17 01:04:48.349] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-17 01:04:48.349] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-17 01:04:48.349] [modengine] [info] Main thread ID: 10088
+[2026-12-17 01:04:48.357] [modengine] [info] Loaded external DLL D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll
+[2026-12-17 01:04:48.357] [modengine] [warning] External dll D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll at base address 0x7ffac69d0000 is not a modengine extension
+[2026-12-17 01:04:48.372] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-17 01:04:48.372] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffafaa30000 is not a modengine extension
+[2026-12-17 01:04:48.463] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll
+[2026-12-17 01:04:48.463] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll at base address 0x7ffae26e0000 is not a modengine extension
+[2026-12-17 01:04:48.463] [modengine] [info] Enabling extension base
+[2026-12-17 01:04:48.464] [modengine] [info] Enabled extension base
+[2026-12-17 01:04:48.464] [modengine] [info] Enabling extension mod_loader
+[2026-12-17 01:04:48.464] [modengine] [info] Installing mod location D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 01:04:48.464] [modengine] [info] Resolved mod path to D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 01:04:48.464] [modengine] [info] Enabled extension mod_loader
+[2026-12-17 01:04:48.522] [modengine] [info] Applied 3 hooks
+[2026-12-17 01:04:48.524] [modengine] [info] Starting worker thread
+[2026-12-17 01:23:19.495] [modengine] [info] Attempting to load global config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\diste\ModEngine\modengine2\config.toml
+[2026-12-17 01:23:19.495] [modengine] [info] Attempting to load mod settings config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\config_eldenringrandomizer.toml
+[2026-12-17 01:23:19.495] [modengine] [info] Local config loaded
+[2026-12-17 01:23:19.495] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-17 01:23:19.495] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-17 01:23:19.495] [modengine] [info] Main thread ID: 25000
+[2026-12-17 01:23:19.504] [modengine] [info] Loaded external DLL D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll
+[2026-12-17 01:23:19.504] [modengine] [warning] External dll D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll at base address 0x7ffac6eb0000 is not a modengine extension
+[2026-12-17 01:23:19.520] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-17 01:23:19.520] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffb081a0000 is not a modengine extension
+[2026-12-17 01:23:19.614] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll
+[2026-12-17 01:23:19.614] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll at base address 0x7ffaf2340000 is not a modengine extension
+[2026-12-17 01:23:19.614] [modengine] [info] Enabling extension base
+[2026-12-17 01:23:19.614] [modengine] [info] Enabled extension base
+[2026-12-17 01:23:19.614] [modengine] [info] Enabling extension mod_loader
+[2026-12-17 01:23:19.614] [modengine] [info] Installing mod location D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 01:23:19.614] [modengine] [info] Resolved mod path to D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 01:23:19.614] [modengine] [info] Enabled extension mod_loader
+[2026-12-17 01:23:19.665] [modengine] [info] Applied 3 hooks
+[2026-12-17 01:23:19.667] [modengine] [info] Starting worker thread
+[2026-12-17 01:35:58.469] [modengine] [info] Attempting to load global config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\diste\ModEngine\modengine2\config.toml
+[2026-12-17 01:35:58.469] [modengine] [info] Attempting to load mod settings config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\config_eldenringrandomizer.toml
+[2026-12-17 01:35:58.470] [modengine] [info] Local config loaded
+[2026-12-17 01:35:58.470] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-17 01:35:58.470] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-17 01:35:58.470] [modengine] [info] Main thread ID: 19316
+[2026-12-17 01:35:58.476] [modengine] [info] Loaded external DLL D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll
+[2026-12-17 01:35:58.476] [modengine] [warning] External dll D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll at base address 0x7ffaca220000 is not a modengine extension
+[2026-12-17 01:35:58.493] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-17 01:35:58.493] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffaf2f60000 is not a modengine extension
+[2026-12-17 01:35:58.590] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll
+[2026-12-17 01:35:58.590] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll at base address 0x7ffaf2340000 is not a modengine extension
+[2026-12-17 01:35:58.590] [modengine] [info] Enabling extension base
+[2026-12-17 01:35:58.590] [modengine] [info] Enabled extension base
+[2026-12-17 01:35:58.590] [modengine] [info] Enabling extension mod_loader
+[2026-12-17 01:35:58.590] [modengine] [info] Installing mod location D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 01:35:58.590] [modengine] [info] Resolved mod path to D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 01:35:58.590] [modengine] [info] Enabled extension mod_loader
+[2026-12-17 01:35:58.640] [modengine] [info] Applied 3 hooks
+[2026-12-17 01:35:58.642] [modengine] [info] Starting worker thread
+[2026-12-17 19:39:23.652] [modengine] [info] Attempting to load global config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\diste\ModEngine\modengine2\config.toml
+[2026-12-17 19:39:23.652] [modengine] [info] Attempting to load mod settings config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\config_eldenringrandomizer.toml
+[2026-12-17 19:39:23.653] [modengine] [info] Local config loaded
+[2026-12-17 19:39:23.653] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-17 19:39:23.653] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-17 19:39:23.653] [modengine] [info] Main thread ID: 18752
+[2026-12-17 19:39:23.682] [modengine] [info] Loaded external DLL D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll
+[2026-12-17 19:39:23.682] [modengine] [warning] External dll D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll at base address 0x7ff9de2f0000 is not a modengine extension
+[2026-12-17 19:39:23.712] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-17 19:39:23.712] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffa28f80000 is not a modengine extension
+[2026-12-17 19:39:23.795] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll
+[2026-12-17 19:39:23.795] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll at base address 0x7ff9da3d0000 is not a modengine extension
+[2026-12-17 19:39:23.795] [modengine] [info] Enabling extension base
+[2026-12-17 19:39:23.795] [modengine] [info] Enabled extension base
+[2026-12-17 19:39:23.795] [modengine] [info] Enabling extension mod_loader
+[2026-12-17 19:39:23.795] [modengine] [info] Installing mod location D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 19:39:23.795] [modengine] [info] Resolved mod path to D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 19:39:23.795] [modengine] [info] Enabled extension mod_loader
+[2026-12-17 19:39:23.833] [modengine] [info] Applied 3 hooks
+[2026-12-17 19:39:23.835] [modengine] [info] Starting worker thread
+[2026-12-17 19:39:51.509] [modengine] [info] Attempting to load global config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\diste\ModEngine\modengine2\config.toml
+[2026-12-17 19:39:51.509] [modengine] [info] Attempting to load mod settings config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\config_eldenringrandomizer.toml
+[2026-12-17 19:39:51.515] [modengine] [info] Local config loaded
+[2026-12-17 19:39:51.515] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-17 19:39:51.515] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-17 19:39:51.515] [modengine] [info] Main thread ID: 1684
+[2026-12-17 19:39:51.541] [modengine] [info] Loaded external DLL D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll
+[2026-12-17 19:39:51.541] [modengine] [warning] External dll D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll at base address 0x7ff9ffa70000 is not a modengine extension
+[2026-12-17 19:39:51.570] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-17 19:39:51.570] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffa28f80000 is not a modengine extension
+[2026-12-17 19:39:51.664] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll
+[2026-12-17 19:39:51.664] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll at base address 0x7ff9ffa20000 is not a modengine extension
+[2026-12-17 19:39:51.664] [modengine] [info] Enabling extension base
+[2026-12-17 19:39:51.664] [modengine] [info] Enabled extension base
+[2026-12-17 19:39:51.664] [modengine] [info] Enabling extension mod_loader
+[2026-12-17 19:39:51.664] [modengine] [info] Installing mod location D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 19:39:51.664] [modengine] [info] Resolved mod path to D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 19:39:51.664] [modengine] [info] Enabled extension mod_loader
+[2026-12-17 19:39:51.705] [modengine] [info] Applied 3 hooks
+[2026-12-17 19:39:51.706] [modengine] [info] Starting worker thread
+[2026-12-17 19:56:18.891] [modengine] [info] Attempting to load global config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\diste\ModEngine\modengine2\config.toml
+[2026-12-17 19:56:18.891] [modengine] [info] Attempting to load mod settings config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\config_eldenringrandomizer.toml
+[2026-12-17 19:56:18.891] [modengine] [info] Local config loaded
+[2026-12-17 19:56:18.891] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-17 19:56:18.891] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-17 19:56:18.891] [modengine] [info] Main thread ID: 1716
+[2026-12-17 19:56:18.897] [modengine] [info] Loaded external DLL D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll
+[2026-12-17 19:56:18.897] [modengine] [warning] External dll D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll at base address 0x7ff9de2e0000 is not a modengine extension
+[2026-12-17 19:56:18.911] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-17 19:56:18.911] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffa2b1b0000 is not a modengine extension
+[2026-12-17 19:56:18.996] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll
+[2026-12-17 19:56:18.996] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll at base address 0x7ff9edb50000 is not a modengine extension
+[2026-12-17 19:56:18.996] [modengine] [info] Enabling extension base
+[2026-12-17 19:56:18.996] [modengine] [info] Enabled extension base
+[2026-12-17 19:56:18.996] [modengine] [info] Enabling extension mod_loader
+[2026-12-17 19:56:18.996] [modengine] [info] Installing mod location D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 19:56:18.996] [modengine] [info] Resolved mod path to D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 19:56:18.996] [modengine] [info] Enabled extension mod_loader
+[2026-12-17 19:56:19.041] [modengine] [info] Applied 3 hooks
+[2026-12-17 19:56:19.043] [modengine] [info] Starting worker thread
+[2026-12-17 20:16:38.885] [modengine] [info] Attempting to load global config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\diste\ModEngine\modengine2\config.toml
+[2026-12-17 20:16:38.885] [modengine] [info] Attempting to load mod settings config at D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\config_eldenringrandomizer.toml
+[2026-12-17 20:16:38.886] [modengine] [info] Local config loaded
+[2026-12-17 20:16:38.886] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-17 20:16:38.886] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-17 20:16:38.886] [modengine] [info] Main thread ID: 13352
+[2026-12-17 20:16:38.892] [modengine] [info] Loaded external DLL D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll
+[2026-12-17 20:16:38.892] [modengine] [warning] External dll D:\ER_Desi_Boyz_Overlay_DLL\EROverlay.dll at base address 0x7ff9edb40000 is not a modengine extension
+[2026-12-17 20:16:38.907] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-17 20:16:38.907] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffa346c0000 is not a modengine extension
+[2026-12-17 20:16:38.988] [modengine] [info] Loaded external DLL D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll
+[2026-12-17 20:16:38.988] [modengine] [warning] External dll D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer\dll\RandomizerHelper.dll at base address 0x7ff9e3420000 is not a modengine extension
+[2026-12-17 20:16:38.988] [modengine] [info] Enabling extension base
+[2026-12-17 20:16:38.988] [modengine] [info] Enabled extension base
+[2026-12-17 20:16:38.988] [modengine] [info] Enabling extension mod_loader
+[2026-12-17 20:16:38.988] [modengine] [info] Installing mod location D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 20:16:38.988] [modengine] [info] Resolved mod path to D:\Elden Ring Randomizer 428 v0.12.2 2026-09-09T07-25Z kRGZWDlvJ\randomizer
+[2026-12-17 20:16:38.988] [modengine] [info] Enabled extension mod_loader
+[2026-12-17 20:16:39.033] [modengine] [info] Applied 3 hooks
+[2026-12-17 20:16:39.036] [modengine] [info] Starting worker thread
+[2026-12-17 21:16:18.097] [modengine] [info] Attempting to load global config at D:\GirlieRando\modengine2\config.toml
+[2026-12-17 21:16:18.097] [modengine] [info] Attempting to load mod settings config at D:\GirlieRando\config_eldenringrandomizer.toml
+[2026-12-17 21:16:18.098] [modengine] [info] Local config loaded
+[2026-12-17 21:16:18.098] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-17 21:16:18.098] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-17 21:16:18.098] [modengine] [info] Main thread ID: 21536
+[2026-12-17 21:16:18.137] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-17 21:16:18.137] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffa57e90000 is not a modengine extension
+[2026-12-17 21:16:18.236] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerHelper.dll
+[2026-12-17 21:16:18.236] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerHelper.dll at base address 0x7ffa4acb0000 is not a modengine extension
+[2026-12-17 21:16:18.262] [modengine] [info] Loaded external DLL D:\GirlieRando\EndlessSnow\EndlessSnow.dll
+[2026-12-17 21:16:18.262] [modengine] [warning] External dll D:\GirlieRando\EndlessSnow\EndlessSnow.dll at base address 0x7ffa65e60000 is not a modengine extension
+[2026-12-17 21:16:18.298] [modengine] [info] Loaded external DLL D:\GirlieRando\DyeMod\erdyes.dll
+[2026-12-17 21:16:18.298] [modengine] [warning] External dll D:\GirlieRando\DyeMod\erdyes.dll at base address 0x7ffa30e40000 is not a modengine extension
+[2026-12-17 21:16:18.298] [modengine] [info] Enabling extension base
+[2026-12-17 21:16:18.298] [modengine] [info] Enabled extension base
+[2026-12-17 21:16:18.298] [modengine] [info] Enabling extension mod_loader
+[2026-12-17 21:16:18.298] [modengine] [info] Installing mod location randomizer
+[2026-12-17 21:16:18.298] [modengine] [info] Resolved mod path to D:\GirlieRando\randomizer
+[2026-12-17 21:16:18.298] [modengine] [info] Enabled extension mod_loader
+[2026-12-17 21:16:18.341] [modengine] [info] Applied 3 hooks
+[2026-12-17 21:16:18.343] [modengine] [info] Starting worker thread

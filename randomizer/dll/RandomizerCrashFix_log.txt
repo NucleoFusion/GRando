@@ -1,0 +1,3 @@
+--------------------------------------------------------------------------------
+[2026-12-17 21:16:18] RandomizerCrashFix.dll initialized with 15 edits
+[2026-12-17 21:16:18] Enemy limit patch by thefifthmatt, No Logo based on SoulSplitter by FrankvdStam, regulation check based on alt-saves by vswarte, menu patch based on eldenring-menu-input-delay-fix by rbignon

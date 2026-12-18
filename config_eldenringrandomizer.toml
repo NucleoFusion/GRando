@@ -1,0 +1,15 @@
+[modengine]
+debug = false
+external_dlls = [
+    "randomizer\\dll\\RandomizerCrashFix.dll",
+    "randomizer\\dll\\RandomizerHelper.dll",
+    "EndlessSnow\\EndlessSnow.dll",
+    "DyeMod\\erdyes.dll",
+]
+
+[extension.mod_loader]
+enabled = true
+loose_params = false
+mods = [
+    { enabled = true, name = "randomizer", path = "randomizer" },
+]
