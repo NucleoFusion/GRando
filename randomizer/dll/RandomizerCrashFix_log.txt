@@ -1,3 +1,18 @@
 --------------------------------------------------------------------------------
 [2026-12-17 21:16:18] RandomizerCrashFix.dll initialized with 15 edits
 [2026-12-17 21:16:18] Enemy limit patch by thefifthmatt, No Logo based on SoulSplitter by FrankvdStam, regulation check based on alt-saves by vswarte, menu patch based on eldenring-menu-input-delay-fix by rbignon
+--------------------------------------------------------------------------------
+[2026-12-18 16:22:27] RandomizerCrashFix.dll initialized with 15 edits
+[2026-12-18 16:22:27] Enemy limit patch by thefifthmatt, No Logo based on SoulSplitter by FrankvdStam, regulation check based on alt-saves by vswarte, menu patch based on eldenring-menu-input-delay-fix by rbignon
+--------------------------------------------------------------------------------
+[2026-12-18 17:01:16] RandomizerCrashFix.dll initialized with 15 edits
+[2026-12-18 17:01:16] Enemy limit patch by thefifthmatt, No Logo based on SoulSplitter by FrankvdStam, regulation check based on alt-saves by vswarte, menu patch based on eldenring-menu-input-delay-fix by rbignon
+--------------------------------------------------------------------------------
+[2026-12-18 17:04:23] RandomizerCrashFix.dll initialized with 15 edits
+[2026-12-18 17:04:23] Enemy limit patch by thefifthmatt, No Logo based on SoulSplitter by FrankvdStam, regulation check based on alt-saves by vswarte, menu patch based on eldenring-menu-input-delay-fix by rbignon
+--------------------------------------------------------------------------------
+[2026-12-18 17:08:43] RandomizerCrashFix.dll initialized with 15 edits
+[2026-12-18 17:08:43] Enemy limit patch by thefifthmatt, No Logo based on SoulSplitter by FrankvdStam, regulation check based on alt-saves by vswarte, menu patch based on eldenring-menu-input-delay-fix by rbignon
+--------------------------------------------------------------------------------
+[2026-12-18 17:11:12] RandomizerCrashFix.dll initialized with 15 edits
+[2026-12-18 17:11:12] Enemy limit patch by thefifthmatt, No Logo based on SoulSplitter by FrankvdStam, regulation check based on alt-saves by vswarte, menu patch based on eldenring-menu-input-delay-fix by rbignon

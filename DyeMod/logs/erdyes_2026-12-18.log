@@ -1,0 +1,56 @@
+[2026-12-18 17:08:43.799] [dyes] [info] Armor dye mod version 1.1.6
+[2026-12-18 17:08:43.799] [dyes] [info] Loading config from D:\GirlieRando\DyeMod\erdyes.ini
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Mountaintop White = #f9fffe"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Stormhill Gray = #9d9d97"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Vagabond Steel = #474f52"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Deathbed Atrous = #1d1d21"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Crucible Bronze = #835432"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Crimson Amber = #b02e26"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Roiling Magma = #f9801d"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Xanthous Frenzy = #fed83d"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Toxic Chartreuse = #80c71f"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Cave Moss Green = #5e7c16"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Cerulean Amber = #169c9c"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Primeval Blue = #3c44aa"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Violet Void = #8932b8"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Madding Magenta = #c74ebd"
+[2026-12-18 17:08:43.799] [dyes] [info] Added color definition "Putrid Pink = #f38baa"
+[2026-12-18 17:08:43.799] [dyes] [info] Added 15 colors
+[2026-12-18 17:08:43.971] [dyes] [warning] [singletons.cpp:66] Unknown singleton CSSightRateRegionMan at 0x7ff7ba239360
+[2026-12-18 17:08:43.971] [dyes] [warning] [singletons.cpp:66] Unknown singleton CSSightRateRegionMan at 0x7ff7ba239360
+[2026-12-18 17:08:43.996] [dyes] [warning] [singletons.cpp:78] Can't find singleton FD4HkEzDrawRigidBodyDispBufferManager
+[2026-12-18 17:08:57.005] [dyes] [info] Sleeping for 8000ms...
+[2026-12-18 17:09:05.006] [dyes] [info] Hooking messages...
+[2026-12-18 17:09:05.006] [dyes] [info] Waiting for messages...
+[2026-12-18 17:09:05.044] [dyes] [info] Detected language "english"
+[2026-12-18 17:09:05.047] [dyes] [info] Hooking talkscripts...
+[2026-12-18 17:09:05.171] [dyes] [info] Initialized mod
+[2026-12-18 17:10:42.351] [dyes] [info] Deinitialized mod
+[2026-12-18 17:11:12.953] [dyes] [info] Armor dye mod version 1.1.6
+[2026-12-18 17:11:12.953] [dyes] [info] Loading config from D:\GirlieRando\DyeMod\erdyes.ini
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Mountaintop White = #f9fffe"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Stormhill Gray = #9d9d97"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Vagabond Steel = #474f52"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Deathbed Atrous = #1d1d21"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Crucible Bronze = #835432"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Crimson Amber = #b02e26"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Roiling Magma = #f9801d"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Xanthous Frenzy = #fed83d"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Toxic Chartreuse = #80c71f"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Cave Moss Green = #5e7c16"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Cerulean Amber = #169c9c"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Primeval Blue = #3c44aa"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Violet Void = #8932b8"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Madding Magenta = #c74ebd"
+[2026-12-18 17:11:12.954] [dyes] [info] Added color definition "Putrid Pink = #f38baa"
+[2026-12-18 17:11:12.954] [dyes] [info] Added 15 colors
+[2026-12-18 17:11:13.184] [dyes] [warning] [singletons.cpp:66] Unknown singleton CSSightRateRegionMan at 0x7ff642139360
+[2026-12-18 17:11:13.184] [dyes] [warning] [singletons.cpp:66] Unknown singleton CSSightRateRegionMan at 0x7ff642139360
+[2026-12-18 17:11:13.223] [dyes] [warning] [singletons.cpp:78] Can't find singleton FD4HkEzDrawRigidBodyDispBufferManager
+[2026-12-18 17:11:26.231] [dyes] [info] Sleeping for 8000ms...
+[2026-12-18 17:11:34.232] [dyes] [info] Hooking messages...
+[2026-12-18 17:11:34.233] [dyes] [info] Waiting for messages...
+[2026-12-18 17:11:34.274] [dyes] [info] Detected language "english"
+[2026-12-18 17:11:34.277] [dyes] [info] Hooking talkscripts...
+[2026-12-18 17:11:34.382] [dyes] [info] Initialized mod
+[2026-12-18 17:13:28.792] [dyes] [info] Deinitialized mod

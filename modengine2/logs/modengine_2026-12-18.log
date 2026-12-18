@@ -1,0 +1,130 @@
+[2026-12-18 16:22:27.225] [modengine] [info] Attempting to load global config at D:\GirlieRando\modengine2\config.toml
+[2026-12-18 16:22:27.225] [modengine] [info] Attempting to load mod settings config at D:\GirlieRando\config_eldenringrandomizer.toml
+[2026-12-18 16:22:27.225] [modengine] [info] Local config loaded
+[2026-12-18 16:22:27.225] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-18 16:22:27.225] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-18 16:22:27.225] [modengine] [info] Main thread ID: 2460
+[2026-12-18 16:22:27.259] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-18 16:22:27.260] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffea0a60000 is not a modengine extension
+[2026-12-18 16:22:27.346] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerHelper.dll
+[2026-12-18 16:22:27.346] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerHelper.dll at base address 0x7ffe6b230000 is not a modengine extension
+[2026-12-18 16:22:27.364] [modengine] [info] Loaded external DLL D:\GirlieRando\EndlessSnow\EndlessSnow.dll
+[2026-12-18 16:22:27.364] [modengine] [warning] External dll D:\GirlieRando\EndlessSnow\EndlessSnow.dll at base address 0x7ffeacb40000 is not a modengine extension
+[2026-12-18 16:22:27.387] [modengine] [info] Loaded external DLL D:\GirlieRando\DyeMod\erdyes.dll
+[2026-12-18 16:22:27.387] [modengine] [warning] External dll D:\GirlieRando\DyeMod\erdyes.dll at base address 0x7ffe38430000 is not a modengine extension
+[2026-12-18 16:22:27.387] [modengine] [info] Enabling extension base
+[2026-12-18 16:22:27.387] [modengine] [info] Enabled extension base
+[2026-12-18 16:22:27.387] [modengine] [info] Enabling extension mod_loader
+[2026-12-18 16:22:27.387] [modengine] [info] Installing mod location randomizer
+[2026-12-18 16:22:27.387] [modengine] [info] Resolved mod path to D:\GirlieRando\randomizer
+[2026-12-18 16:22:27.387] [modengine] [info] Enabled extension mod_loader
+[2026-12-18 16:22:27.425] [modengine] [info] Applied 3 hooks
+[2026-12-18 16:22:27.427] [modengine] [info] Starting worker thread
+[2026-12-18 17:01:16.943] [modengine] [info] Attempting to load global config at D:\GirlieRando\modengine2\config.toml
+[2026-12-18 17:01:16.943] [modengine] [info] Attempting to load mod settings config at D:\GirlieRando\config_eldenringrandomizer.toml
+[2026-12-18 17:01:16.944] [modengine] [info] Local config loaded
+[2026-12-18 17:01:16.944] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-18 17:01:16.944] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-18 17:01:16.944] [modengine] [info] Main thread ID: 23960
+[2026-12-18 17:01:16.962] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-18 17:01:16.962] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffea09a0000 is not a modengine extension
+[2026-12-18 17:01:17.037] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerHelper.dll
+[2026-12-18 17:01:17.037] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerHelper.dll at base address 0x7ffea0950000 is not a modengine extension
+[2026-12-18 17:01:17.038] [modengine] [info] Loaded external DLL D:\GirlieRando\EndlessSnow\EndlessSnow.dll
+[2026-12-18 17:01:17.038] [modengine] [warning] External dll D:\GirlieRando\EndlessSnow\EndlessSnow.dll at base address 0x7ffeacb40000 is not a modengine extension
+[2026-12-18 17:01:17.044] [modengine] [info] Loaded external DLL D:\GirlieRando\DyeMod\erdyes.dll
+[2026-12-18 17:01:17.044] [modengine] [warning] External dll D:\GirlieRando\DyeMod\erdyes.dll at base address 0x7ffe37df0000 is not a modengine extension
+[2026-12-18 17:01:17.044] [modengine] [info] Enabling extension base
+[2026-12-18 17:01:17.044] [modengine] [info] Enabled extension base
+[2026-12-18 17:01:17.044] [modengine] [info] Enabling extension mod_loader
+[2026-12-18 17:01:17.044] [modengine] [info] Installing mod location randomizer
+[2026-12-18 17:01:17.044] [modengine] [info] Resolved mod path to D:\GirlieRando\randomizer
+[2026-12-18 17:01:17.044] [modengine] [info] Enabled extension mod_loader
+[2026-12-18 17:01:17.091] [modengine] [info] Applied 3 hooks
+[2026-12-18 17:01:17.093] [modengine] [info] Starting worker thread
+[2026-12-18 17:04:23.926] [modengine] [info] Attempting to load global config at D:\GirlieRando\modengine2\config.toml
+[2026-12-18 17:04:23.926] [modengine] [info] Attempting to load mod settings config at D:\GirlieRando\config_eldenringrandomizer.toml
+[2026-12-18 17:04:23.927] [modengine] [info] Local config loaded
+[2026-12-18 17:04:23.927] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-18 17:04:23.927] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-18 17:04:23.927] [modengine] [info] Main thread ID: 21016
+[2026-12-18 17:04:23.948] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-18 17:04:23.948] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffea0250000 is not a modengine extension
+[2026-12-18 17:04:24.033] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerHelper.dll
+[2026-12-18 17:04:24.033] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerHelper.dll at base address 0x7ffea08e0000 is not a modengine extension
+[2026-12-18 17:04:24.034] [modengine] [info] Loaded external DLL D:\GirlieRando\EndlessSnow\EndlessSnow.dll
+[2026-12-18 17:04:24.034] [modengine] [warning] External dll D:\GirlieRando\EndlessSnow\EndlessSnow.dll at base address 0x7ffea7df0000 is not a modengine extension
+[2026-12-18 17:04:24.040] [modengine] [info] Loaded external DLL D:\GirlieRando\DyeMod\erdyes.dll
+[2026-12-18 17:04:24.040] [modengine] [warning] External dll D:\GirlieRando\DyeMod\erdyes.dll at base address 0x7ffe99b40000 is not a modengine extension
+[2026-12-18 17:04:24.040] [modengine] [info] Enabling extension base
+[2026-12-18 17:04:24.040] [modengine] [info] Enabled extension base
+[2026-12-18 17:04:24.040] [modengine] [info] Enabling extension mod_loader
+[2026-12-18 17:04:24.040] [modengine] [info] Installing mod location randomizer
+[2026-12-18 17:04:24.040] [modengine] [info] Resolved mod path to D:\GirlieRando\randomizer
+[2026-12-18 17:04:24.040] [modengine] [info] Enabled extension mod_loader
+[2026-12-18 17:04:24.090] [modengine] [info] Applied 3 hooks
+[2026-12-18 17:04:24.092] [modengine] [info] Starting worker thread
+[2026-12-18 17:08:43.706] [modengine] [info] Attempting to load global config at D:\GirlieRando\modengine2\config.toml
+[2026-12-18 17:08:43.706] [modengine] [info] Attempting to load mod settings config at D:\GirlieRando\config_eldenringrandomizer.toml
+[2026-12-18 17:08:43.707] [modengine] [info] Local config loaded
+[2026-12-18 17:08:43.707] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-18 17:08:43.707] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-18 17:08:43.707] [modengine] [info] Main thread ID: 7192
+[2026-12-18 17:08:43.724] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-18 17:08:43.724] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffe9a950000 is not a modengine extension
+[2026-12-18 17:08:43.796] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerHelper.dll
+[2026-12-18 17:08:43.796] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerHelper.dll at base address 0x7ffea0990000 is not a modengine extension
+[2026-12-18 17:08:43.796] [modengine] [info] Loaded external DLL D:\GirlieRando\EndlessSnow\EndlessSnow.dll
+[2026-12-18 17:08:43.796] [modengine] [warning] External dll D:\GirlieRando\EndlessSnow\EndlessSnow.dll at base address 0x7ffeacb40000 is not a modengine extension
+[2026-12-18 17:08:43.800] [modengine] [info] Loaded external DLL D:\GirlieRando\DyeMod\erdyes.dll
+[2026-12-18 17:08:43.800] [modengine] [warning] External dll D:\GirlieRando\DyeMod\erdyes.dll at base address 0x7ffe99b40000 is not a modengine extension
+[2026-12-18 17:08:43.800] [modengine] [info] Enabling extension base
+[2026-12-18 17:08:43.800] [modengine] [info] Enabled extension base
+[2026-12-18 17:08:43.800] [modengine] [info] Enabling extension mod_loader
+[2026-12-18 17:08:43.800] [modengine] [info] Installing mod location randomizer
+[2026-12-18 17:08:43.800] [modengine] [info] Resolved mod path to D:\GirlieRando\randomizer
+[2026-12-18 17:08:43.800] [modengine] [info] Enabled extension mod_loader
+[2026-12-18 17:08:43.842] [modengine] [info] Applied 3 hooks
+[2026-12-18 17:08:43.844] [modengine] [info] Starting worker thread
+[2026-12-18 17:10:42.397] [modengine] [info] Destroying
+[2026-12-18 17:10:42.397] [modengine] [info] Destroying
+[2026-12-18 17:10:42.398] [modengine] [info] Destroying
+[2026-12-18 17:10:42.398] [modengine] [info] Destroying
+[2026-12-18 17:10:42.398] [modengine] [info] Destroying
+[2026-12-18 17:10:42.398] [modengine] [info] Destroying
+[2026-12-18 17:10:42.398] [modengine] [info] Destroying
+[2026-12-18 17:10:42.400] [modengine] [info] Destroying
+[2026-12-18 17:10:42.400] [modengine] [info] Destroying
+[2026-12-18 17:10:42.401] [modengine] [info] Destroying
+[2026-12-18 17:11:12.858] [modengine] [info] Attempting to load global config at D:\GirlieRando\modengine2\config.toml
+[2026-12-18 17:11:12.858] [modengine] [info] Attempting to load mod settings config at D:\GirlieRando\config_eldenringrandomizer.toml
+[2026-12-18 17:11:12.859] [modengine] [info] Local config loaded
+[2026-12-18 17:11:12.859] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-18 17:11:12.859] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-18 17:11:12.859] [modengine] [info] Main thread ID: 21000
+[2026-12-18 17:11:12.873] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-18 17:11:12.873] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffea3410000 is not a modengine extension
+[2026-12-18 17:11:12.941] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerHelper.dll
+[2026-12-18 17:11:12.941] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerHelper.dll at base address 0x7ffea0990000 is not a modengine extension
+[2026-12-18 17:11:12.948] [modengine] [info] Loaded external DLL D:\GirlieRando\EndlessSnow\EndlessSnow.dll
+[2026-12-18 17:11:12.948] [modengine] [warning] External dll D:\GirlieRando\EndlessSnow\EndlessSnow.dll at base address 0x7ffeacb40000 is not a modengine extension
+[2026-12-18 17:11:12.954] [modengine] [info] Loaded external DLL D:\GirlieRando\DyeMod\erdyes.dll
+[2026-12-18 17:11:12.954] [modengine] [warning] External dll D:\GirlieRando\DyeMod\erdyes.dll at base address 0x7ffea03b0000 is not a modengine extension
+[2026-12-18 17:11:12.954] [modengine] [info] Enabling extension base
+[2026-12-18 17:11:12.954] [modengine] [info] Enabled extension base
+[2026-12-18 17:11:12.954] [modengine] [info] Enabling extension mod_loader
+[2026-12-18 17:11:12.954] [modengine] [info] Installing mod location randomizer
+[2026-12-18 17:11:12.954] [modengine] [info] Resolved mod path to D:\GirlieRando\randomizer
+[2026-12-18 17:11:12.954] [modengine] [info] Enabled extension mod_loader
+[2026-12-18 17:11:12.996] [modengine] [info] Applied 3 hooks
+[2026-12-18 17:11:12.998] [modengine] [info] Starting worker thread
+[2026-12-18 17:13:28.810] [modengine] [info] Destroying
+[2026-12-18 17:13:28.811] [modengine] [info] Destroying
+[2026-12-18 17:13:28.811] [modengine] [info] Destroying
+[2026-12-18 17:13:28.811] [modengine] [info] Destroying
+[2026-12-18 17:13:28.811] [modengine] [info] Destroying
+[2026-12-18 17:13:28.811] [modengine] [info] Destroying
+[2026-12-18 17:13:28.811] [modengine] [info] Destroying
+[2026-12-18 17:13:28.813] [modengine] [info] Destroying
+[2026-12-18 17:13:28.813] [modengine] [info] Destroying
+[2026-12-18 17:13:28.814] [modengine] [info] Destroying

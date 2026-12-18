@@ -9,3 +9,30 @@
 [2026-12-17 21:19:24] GiveItem 1: 4000041B -> 4000041B (1x, -1 relay)
 [2026-12-17 21:21:39] GiveItem 0: 40002710 -> 40002710 (1x, -1 relay)
 [2026-12-17 21:21:39] GiveItem 0: 400005C8 -> 400005C8 (1x, -1 relay)
+--------------------------------------------------------------------------------
+[2026-12-18 16:22:27] Settings: autoEquip=false*, equipShop=true, equipWeapons=true, bowLeft=true*, castLeft=true, equipArmor=true, equipAccessory=true, equipSpells=true, equipCrystalTears=true, autoUpgrade=true, autoUpgradeWeapons=true, regionLockWeapons=false, weaponLevelsBelowMax=0, weaponLevelRange=0, autoUpgradeSpiritAshes=true, autoUpgradeEquipped=true*, autoUpgradeDropped=true*
+[2026-12-18 16:22:27] RandomizerHelper initialized 00007FF728194FB8
+[2026-12-18 16:23:25] GiveItem 0: 4000006A -> 4000006A (1x, -1 relay)
+[2026-12-18 16:25:39] GiveItem 0: 400003E9 -> 400003E9 (3x, -1 relay)
+[2026-12-18 16:25:39] GiveItem 1: 4000041B -> 4000041B (1x, -1 relay)
+[2026-12-18 16:26:00] GiveItem 0: 40002710 -> 40002710 (1x, -1 relay)
+[2026-12-18 16:26:00] GiveItem 0: 400005C8 -> 400005C8 (1x, -1 relay)
+--------------------------------------------------------------------------------
+[2026-12-18 17:01:16] Settings: autoEquip=false*, equipShop=true, equipWeapons=true, bowLeft=true*, castLeft=true, equipArmor=true, equipAccessory=true, equipSpells=true, equipCrystalTears=true, autoUpgrade=true, autoUpgradeWeapons=true, regionLockWeapons=false, weaponLevelsBelowMax=0, weaponLevelRange=0, autoUpgradeSpiritAshes=true, autoUpgradeEquipped=true*, autoUpgradeDropped=true*
+[2026-12-18 17:01:17] RandomizerHelper initialized 00007FF786C94FB8
+[2026-12-18 17:02:28] GiveItem 0: 4000006A -> 4000006A (1x, -1 relay)
+--------------------------------------------------------------------------------
+[2026-12-18 17:04:23] Settings: autoEquip=false*, equipShop=true, equipWeapons=true, bowLeft=true*, castLeft=true, equipArmor=true, equipAccessory=true, equipSpells=true, equipCrystalTears=true, autoUpgrade=true, autoUpgradeWeapons=true, regionLockWeapons=false, weaponLevelsBelowMax=0, weaponLevelRange=0, autoUpgradeSpiritAshes=true, autoUpgradeEquipped=true*, autoUpgradeDropped=true*
+[2026-12-18 17:04:24] RandomizerHelper initialized 00007FF7BA234FB8
+[2026-12-18 17:05:39] GiveItem 0: 4000006A -> 4000006A (1x, -1 relay)
+[2026-12-18 17:06:55] GiveItem 0: 400003E9 -> 400003E9 (3x, -1 relay)
+[2026-12-18 17:06:55] GiveItem 1: 4000041B -> 4000041B (1x, -1 relay)
+--------------------------------------------------------------------------------
+[2026-12-18 17:08:43] Settings: autoEquip=false*, equipShop=true, equipWeapons=true, bowLeft=true*, castLeft=true, equipArmor=true, equipAccessory=true, equipSpells=true, equipCrystalTears=true, autoUpgrade=true, autoUpgradeWeapons=true, regionLockWeapons=false, weaponLevelsBelowMax=0, weaponLevelRange=0, autoUpgradeSpiritAshes=true, autoUpgradeEquipped=true*, autoUpgradeDropped=true*
+[2026-12-18 17:08:43] RandomizerHelper initialized 00007FF7BA234FB8
+--------------------------------------------------------------------------------
+[2026-12-18 17:11:12] Settings: autoEquip=false*, equipShop=true, equipWeapons=true, bowLeft=true*, castLeft=true, equipArmor=true, equipAccessory=true, equipSpells=true, equipCrystalTears=true, autoUpgrade=true, autoUpgradeWeapons=true, regionLockWeapons=false, weaponLevelsBelowMax=0, weaponLevelRange=0, autoUpgradeSpiritAshes=true, autoUpgradeEquipped=true*, autoUpgradeDropped=true*
+[2026-12-18 17:11:12] RandomizerHelper initialized 00007FF642134FB8
+[2026-12-18 17:11:52] GiveItem 0: 4000006A -> 4000006A (1x, -1 relay)
+[2026-12-18 17:13:10] GiveItem 0: 400003E9 -> 400003E9 (3x, -1 relay)
+[2026-12-18 17:13:10] GiveItem 1: 4000041B -> 4000041B (1x, -1 relay)
