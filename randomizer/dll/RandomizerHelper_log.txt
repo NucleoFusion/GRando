@@ -36,3 +36,8 @@
 [2026-12-18 17:11:52] GiveItem 0: 4000006A -> 4000006A (1x, -1 relay)
 [2026-12-18 17:13:10] GiveItem 0: 400003E9 -> 400003E9 (3x, -1 relay)
 [2026-12-18 17:13:10] GiveItem 1: 4000041B -> 4000041B (1x, -1 relay)
+--------------------------------------------------------------------------------
+[2026-12-19 15:15:57] Settings: autoEquip=false*, equipShop=true, equipWeapons=true, bowLeft=true*, castLeft=true, equipArmor=true, equipAccessory=true, equipSpells=true, equipCrystalTears=true, autoUpgrade=true, autoUpgradeWeapons=true, regionLockWeapons=false, weaponLevelsBelowMax=0, weaponLevelRange=0, autoUpgradeSpiritAshes=true, autoUpgradeEquipped=true*, autoUpgradeDropped=true*
+[2026-12-19 15:15:57] RandomizerHelper initialized 00007FF713C54FB8
+[2026-12-19 15:18:01] GiveItem 0: 4000006A -> 4000006A (1x, -1 relay)
+[2026-12-19 15:19:36] GiveItem 0: 4000119E -> 4000119E (1x, -1 relay)

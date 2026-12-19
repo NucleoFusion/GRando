@@ -1,0 +1,22 @@
+[2026-12-19 15:15:57.458] [modengine] [info] Attempting to load global config at D:\GirlieRando\modengine2\config.toml
+[2026-12-19 15:15:57.458] [modengine] [info] Attempting to load mod settings config at D:\GirlieRando\config_eldenringrandomizer.toml
+[2026-12-19 15:15:57.465] [modengine] [info] Local config loaded
+[2026-12-19 15:15:57.466] [modengine] [info] ModEngine version 2.1.0-0924ab36f1311bf84e7e626740b4bf2c0d54909a initializing for Elden Ring
+[2026-12-19 15:15:57.466] [modengine] [info] Local settings loaded: true, Global settings loaded: false
+[2026-12-19 15:15:57.466] [modengine] [info] Main thread ID: 9108
+[2026-12-19 15:15:57.502] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll
+[2026-12-19 15:15:57.503] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerCrashFix.dll at base address 0x7ffafef60000 is not a modengine extension
+[2026-12-19 15:15:57.602] [modengine] [info] Loaded external DLL D:\GirlieRando\randomizer\dll\RandomizerHelper.dll
+[2026-12-19 15:15:57.602] [modengine] [warning] External dll D:\GirlieRando\randomizer\dll\RandomizerHelper.dll at base address 0x7ffafe290000 is not a modengine extension
+[2026-12-19 15:15:57.620] [modengine] [info] Loaded external DLL D:\GirlieRando\EndlessSnow\EndlessSnow.dll
+[2026-12-19 15:15:57.620] [modengine] [warning] External dll D:\GirlieRando\EndlessSnow\EndlessSnow.dll at base address 0x7ffb8f830000 is not a modengine extension
+[2026-12-19 15:15:57.653] [modengine] [info] Loaded external DLL D:\GirlieRando\DyeMod\erdyes.dll
+[2026-12-19 15:15:57.653] [modengine] [warning] External dll D:\GirlieRando\DyeMod\erdyes.dll at base address 0x7ffafe620000 is not a modengine extension
+[2026-12-19 15:15:57.653] [modengine] [info] Enabling extension base
+[2026-12-19 15:15:57.653] [modengine] [info] Enabled extension base
+[2026-12-19 15:15:57.653] [modengine] [info] Enabling extension mod_loader
+[2026-12-19 15:15:57.653] [modengine] [info] Installing mod location randomizer
+[2026-12-19 15:15:57.653] [modengine] [info] Resolved mod path to D:\GirlieRando\randomizer
+[2026-12-19 15:15:57.653] [modengine] [info] Enabled extension mod_loader
+[2026-12-19 15:15:57.697] [modengine] [info] Applied 3 hooks
+[2026-12-19 15:15:57.698] [modengine] [info] Starting worker thread
